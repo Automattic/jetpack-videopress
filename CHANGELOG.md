@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Dashboard: Load the video library without requesting each video from WordPress.com, so it opens faster and also works while the connection is down.
 - Video block: Recognize the site's own videos when their local VideoPress ID is missing, and restore it.
 
 ## [0.71.0] - 2026-12-28
