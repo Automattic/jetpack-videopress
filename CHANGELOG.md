@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Removed
+- Remove obsolete guards and fallbacks.
+
 ## [0.71.0] - 2026-12-28
 ### Added
 - Add an ability that lets AI agents delete a video, and let them find the posts that embed it first. [#56442]
