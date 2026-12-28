@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Video block: Recognize the site's own videos when their local VideoPress ID is missing, and restore it.
+
 ## [0.71.0] - 2026-12-28
 ### Added
 - Add an ability that lets AI agents delete a video, and let them find the posts that embed it first. [#56442]
