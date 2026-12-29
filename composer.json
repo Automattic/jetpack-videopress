@@ -16,7 +16,7 @@
 		"automattic/jetpack-wp-build-polyfills": "^0.8.6"
 	},
 	"require-dev": {
-		"automattic/jetpack-seo": "^0.18.2",
+		"automattic/jetpack-seo": "^0.18.3-alpha",
 		"automattic/phpunit-select-config": "^1.0.13",
 		"brain/monkey": "^2.6.2",
 		"yoast/phpunit-polyfills": "^4.0.0"

@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Dashboard: Load the video library without requesting each video from WordPress.com, so it opens faster and also works while the connection is down.
+- Format video and chapter counts with locale-aware number separators.
 - Video block: Recognize the site's own videos when their local VideoPress ID is missing, and restore it.
 - VideoPress block: Show the real progress when a video from the Media Library is sent to VideoPress, and show an error when the upload stops moving.
 
