@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Dashboard: Show a video's views, impressions, and watch time for the last 30 days on its details page.
+- Subtitles: Let people change the order in which the player lists the languages.
 - Video library: List uploads that were interrupted in this browser, so they can be resumed.
 - VideoPress block: Add a setting to hide the video title in the player.
 
