@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Video library: List uploads that were interrupted in this browser, so they can be resumed.
 - VideoPress block: Add a setting to hide the video title in the player.
 
 ### Removed
