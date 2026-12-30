@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Credit videos to the user who uploaded them, not to the site owner.
 - Dashboard: Load the video library without requesting each video from WordPress.com, so it opens faster and also works while the connection is down.
 - Format video and chapter counts with locale-aware number separators.
 - Media Library: Allow removing a video that belongs to another WordPress.com site, such as after a site migration, instead of refusing every time.
