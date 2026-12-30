@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Media Library: Allow removing a video that belongs to another WordPress.com site, such as after a site migration, instead of refusing every time.
 - Subtitles: Let people replace auto-generated subtitles with a file or an edit, and ask before doing it.
 - Video block: Recognize the site's own videos when their local VideoPress ID is missing, and restore it.
+- Video library: Say when a video is no longer available to the site instead of showing it as processing forever.
 - Video library: Show the file size of videos hosted on VideoPress instead of 0 B.
 - VideoPress block: Explain when another site's video can't be embedded because sharing is turned off for it.
 - VideoPress block: Show the real progress when a video from the Media Library is sent to VideoPress, and show an error when the upload stops moving.
