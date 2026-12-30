@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Dashboard: Load the video library without requesting each video from WordPress.com, so it opens faster and also works while the connection is down.
 - Format video and chapter counts with locale-aware number separators.
+- Media Library: Allow removing a video that belongs to another WordPress.com site, such as after a site migration, instead of refusing every time.
 - Subtitles: Let people replace auto-generated subtitles with a file or an edit, and ask before doing it.
 - Video block: Recognize the site's own videos when their local VideoPress ID is missing, and restore it.
 - Video library: Show the file size of videos hosted on VideoPress instead of 0 B.
