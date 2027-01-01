@@ -13,7 +13,7 @@
 		"automattic/jetpack-plans": "^0.17.2",
 		"automattic/jetpack-status": "^7.1.5",
 		"automattic/jetpack-wp-abilities": "^0.3.3",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.6"
+		"automattic/jetpack-wp-build-polyfills": "^0.8.7-alpha"
 	},
 	"require-dev": {
 		"automattic/jetpack-seo": "^0.18.3-alpha",
